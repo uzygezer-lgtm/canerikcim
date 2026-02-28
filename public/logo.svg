@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <radialGradient id="plumGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="70%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#064E3B" />
+    </radialGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#A7F3D0" />
+    </linearGradient>
+    <filter id="dropShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#064E3B" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  
+  <!-- Shadow under the plum -->
+  <ellipse cx="256" cy="440" rx="140" ry="20" fill="rgba(15, 23, 42, 0.15)" />
+  
+  <!-- Plum Body -->
+  <path d="M256,420 C140,420 80,330 90,230 C100,120 180,90 256,100 C332,90 412,120 422,230 C432,330 372,420 256,420 Z" fill="url(#plumGrad)" filter="url(#dropShadow)"/>
+  
+  <!-- Plum indent detailing (the crease) -->
+  <path d="M256,100 C240,150 240,350 256,420" fill="none" stroke="#047857" stroke-width="12" stroke-linecap="round" opacity="0.6" style="mix-blend-mode: multiply;"/>
+  <path d="M256,100 C270,150 270,350 256,420" fill="none" stroke="#34D399" stroke-width="8" stroke-linecap="round" opacity="0.5" style="mix-blend-mode: screen;"/>
+  
+  <!-- Highlight reflection -->
+  <ellipse cx="190" cy="200" rx="40" ry="70" fill="white" opacity="0.15" transform="rotate(-30 190 200)" />
+  <ellipse cx="160" cy="160" rx="15" ry="25" fill="white" opacity="0.3" transform="rotate(-40 160 160)" />
+
+  <!-- Stem -->
+  <path d="M256,110 C260,80 270,50 310,30" fill="none" stroke="#78350F" stroke-width="14" stroke-linecap="round"/>
+  
+  <!-- Main Leaf -->
+  <path d="M300,50 C360,20 450,40 480,100 C490,120 450,160 400,160 C320,160 280,100 300,50 Z" fill="url(#leafGrad)" filter="url(#dropShadow)"/>
+  <!-- Leaf Vein -->
+  <path d="M300,50 C350,80 410,120 470,100" fill="none" stroke="#064E3B" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+</svg>
